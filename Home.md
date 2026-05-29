@@ -9,3 +9,5 @@ The workflow is split into sections, containing:
    b. Gene set enrichment analysis   
    c. Gene ontology  
    d. And additional analysis methods
+
+This Workflow was compiled using code provided by Dr. Matt Zinkgraf, Monique Poulson, Paige S Edwards, Hailey Brenden, Nevada Reinhardt-Slaughter, and Jed Christian Pagcaliwagan.
